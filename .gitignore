@@ -1,0 +1,8 @@
+wave3d_seq
+wave3d_omp
+wave3d_mpi
+wave3d_mpi_omp
+wave3d_mpi_cuda
+*.o
+out.*.txt
+.DS_Store
